@@ -31,4 +31,9 @@ router.use('/wishlist', wishlistRoutes);
 // Example: router.use('/auth', require('./authRoutes'));
 // Add all resource routes here
 
+// Test route
+router.get('/test', (req, res) => {
+  res.status(200).json({ message: "Test route working!" });
+});
+
 module.exports = router;
