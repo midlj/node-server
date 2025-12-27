@@ -3,6 +3,7 @@
 A production-ready e-commerce backend built with Node.js, Express, and MongoDB.
 
 ## Features
+
 - RESTful API with modular controllers, services, and routes
 - JWT authentication (login, register, refresh tokens, bcrypt password hashing)
 - Role-based access: Admin, Store Manager, User
@@ -31,6 +32,7 @@ A production-ready e-commerce backend built with Node.js, Express, and MongoDB.
    ```
 
 ## Project Structure
+
 - `src/` - Main source code (controllers, models, routes, middleware, services, config, utils)
 - `tests/` - Test cases
 - `seed/` - Seed scripts and data
@@ -38,8 +40,13 @@ A production-ready e-commerce backend built with Node.js, Express, and MongoDB.
 - `.vscode/` - VSCode tasks
 
 ## Documentation
+
 - API docs available at `/api-docs` (Swagger UI)
 
 ---
 
 For more details, see code comments and Swagger docs.
+
+---
+
+run with docker with one command = ./run.sh start
